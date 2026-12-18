@@ -1,5 +1,3 @@
-"""Scoring engine tests: weights, math, no-inflation guarantees."""
-
 from __future__ import annotations
 
 from scoring.scoring_engine import build_report, score_categories
